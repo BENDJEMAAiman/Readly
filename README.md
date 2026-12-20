@@ -58,6 +58,8 @@ set reading goals, and capture notes along the way.
 
 [![Architecture diagram](https://gitdiagram.com/diagram-badge.svg)](https://gitdiagram.com/bendjemaaiman/readly?utm_source=readme&utm_medium=badge)
 
+[![Architecture diagram of bendjemaaiman/readly](https://gitdiagram.com/bendjemaaiman/readly/diagram.png)](https://gitdiagram.com/bendjemaaiman/readly?utm_source=readme&utm_medium=picture)
+
 Readly follows a feature-based architecture with a clear separation
 between presentation, business logic, and data layers.
 
